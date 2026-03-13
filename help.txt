@@ -1,0 +1,29 @@
+====================================================
+        Kitty Shortcut
+====================================================
+
+-----------------------------------------
+| Show HELP     | ctrl+shift + f1       |
+| Search        | ctrl+shift+/          |
+-----------------------------------------
+
+■◇◇TAB
+-----------------------------------------
+| New           | ctrl+shift + t        |
+| Close         | ctrl+shift + q        |
+| Move          | ctrl+shift + ←  →   |
+| SetTitle      | ctrl+shift + alt+t    |
+-----------------------------------------
+
+■◇◇WINDOW
+-----------------------------------------
+| New           | ctrl+shift + enter    |
+| Close         | ctrl+shift + w        |
+| Move          | ctrl+shift + [ ]      |
+| Swap          | ctrl+shift + f7       |
+-----------------------------------------
+
+
+by ~/.config/kitty/help.txt
+   ~/.bashrc
+
