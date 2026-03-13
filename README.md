@@ -8,7 +8,7 @@
 ## 入手
 ```sh
 $ cd ~/.config/kitty/
-$ git clone 
+$ git clone https://github.com/rkejrk/rkejrk-kitty-setting.git
 ```
 
 ## welcome message
